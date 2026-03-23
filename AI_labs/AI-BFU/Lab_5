@@ -1,0 +1,20 @@
+Ожидаемый вывод (TensorFlow + PyTorch):
+
+    e=0.0 tests passed
+    e=0.1 tests passed
+    e=0.5 tests passed
+
+    epoch #0 mean reward = 13.440 epsilon = 0.500
+    epoch #1 mean reward = 13.980 epsilon = 0.495
+    epoch #2 mean reward = 13.320 epsilon = 0.490
+    epoch #3 mean reward = 15.910 epsilon = 0.485
+    ...
+    epoch #XXX mean reward = 312.450 epsilon = 0.001
+    You Win!
+
+Пояснение к результатам:
+
+    В начале обучения награда низкая (10-20 шагов) - агент исследует
+    Постепенно награда растет, могут быть сильные колебания
+    При достижении >300 шагов задача считается решенной
+    Эпсилон (жадность) уменьшается от 0.5 до ~0.001
